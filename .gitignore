@@ -1,0 +1,6 @@
+# Obsidian configuration
+.obsidian/
+**/.obsidian/
+
+# Original dataset
+hotel_bookings.csv
